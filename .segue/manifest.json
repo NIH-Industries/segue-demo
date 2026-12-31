@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "published": "2026-12-30T13:03:19Z",
+  "published": "2026-12-31T04:22:03Z",
   "tracks": 25,
   "files": {
     "library": {
-      "name": "library-89a56da2076bfe25.deflate",
-      "sha256": "89a56da2076bfe2550431e680888cc8103ceb2c1aab52547a353619108de0152",
-      "bytes": 8697,
+      "name": "library-7329baf916c17697.deflate",
+      "sha256": "7329baf916c176973d0f6d44b0729771f50357254d86d270714f0ae452fe75fc",
+      "bytes": 8869,
       "compressed": true
     },
     "covers": {
-      "name": "covers-51c72b15d2be505b.db",
-      "sha256": "51c72b15d2be505bbca3d1b567d3d1a6990a2d850b4aa732a8d3c6e34a397f9c",
-      "bytes": 61440,
+      "name": "covers-35342ebc2ee067db.db",
+      "sha256": "35342ebc2ee067db051afc4056e1690456b9037f6fab3eee69d13f3c50baabff",
+      "bytes": 339968,
       "compressed": false
     }
   }

@@ -1,19 +1,25 @@
 {
   "version": 1,
-  "published": "2026-12-31T04:22:03Z",
+  "published": "2027-01-02T06:13:54Z",
   "tracks": 25,
   "files": {
     "library": {
-      "name": "library-7329baf916c17697.deflate",
-      "sha256": "7329baf916c176973d0f6d44b0729771f50357254d86d270714f0ae452fe75fc",
-      "bytes": 8869,
+      "name": "library-cce8296e14d8bc43.deflate",
+      "sha256": "cce8296e14d8bc43aa8020f8c8ac22e057525f3264eca2c888d004b2e3aab2cf",
+      "bytes": 8963,
       "compressed": true
     },
     "covers": {
-      "name": "covers-35342ebc2ee067db.db",
-      "sha256": "35342ebc2ee067db051afc4056e1690456b9037f6fab3eee69d13f3c50baabff",
+      "name": "covers-82a9c103477c5305.db",
+      "sha256": "82a9c103477c5305df77e2d2ca700efacb3f99d0c4230510a7628b9b9557cc9d",
       "bytes": 339968,
       "compressed": false
+    },
+    "waveforms": {
+      "name": "waveforms-072c03c25b9c61d0.deflate",
+      "sha256": "072c03c25b9c61d099bf1409686303c28226ffcd1aff6bcc6e7a6aeed673f914",
+      "bytes": 9993,
+      "compressed": true
     }
   }
 }
